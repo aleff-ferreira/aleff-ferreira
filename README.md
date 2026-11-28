@@ -1,16 +1,17 @@
-# Hi, I’m Aleff 👋
+# Before the first symptom
 
-I’m a biomedical scientist with a PhD in Biomolecules from São Paulo State University (UNESP). I study how toxins interact with biomolecules, with the goal of informing treatments for neglected diseases.
+A toxin binds to a protein. For a while, there may be no outward sign.
 
-## Research interests
+I’m Aleff, a biomedical scientist with a PhD in Biomolecules from São Paulo State University (UNESP). I study how toxins interact with biomolecules and what those encounters might teach us about treating neglected diseases.
 
-I’m exploring molecular dynamics and computational modeling as tools for identifying bioactive compounds.
+## The next frame
 
-## Collaborations
+Pause a molecular dynamics simulation and two molecules can look inseparable. Let it run. Sometimes they drift apart.
 
-I’m open to academic and industry collaborations in bioinformatics, structural biology, and pharmacology. I’m especially interested in drug discovery projects that use computational predictions to guide experimental validation.
+I’m exploring how computational modeling can help identify bioactive compounds worth testing.
 
-## Connect
+## What survives the test
 
-- [LinkedIn](https://www.linkedin.com/in/aleff-ferreira-francisco/)
-- [Lattes CV](http://lattes.cnpq.br/6740177714494876)
+I welcome academic and industry collaborators in bioinformatics, structural biology, and pharmacology. If your model points to a promising compound, I’d like to help find out whether the prediction holds up at the bench.
+
+[LinkedIn](https://www.linkedin.com/in/aleff-ferreira-francisco/) · [Lattes CV](http://lattes.cnpq.br/6740177714494876)
