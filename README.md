@@ -1,9 +1,13 @@
-# Hi, I’m Aleff 👋
+# Hi, I’m Aleff
 
-I’m a biomedical scientist with a PhD in Biomolecules from São Paulo State University (UNESP). I study how toxins interact with other biomolecules and what that might teach us about treating neglected diseases.
+I’m a biomedical scientist with a PhD in Biomolecules from São Paulo State University (UNESP). I study how toxins interact with proteins and other biomolecules, and what those interactions might teach us about treating neglected diseases.
 
-Lately I’ve been exploring molecular dynamics. A protein keeps moving after a toxin binds, and I’d like to understand what changes as it does.
+## After the toxin leaves
 
-If you work in bioinformatics, structural biology, or pharmacology, I’d be happy to compare notes. I’m especially interested in projects where we can model a compound and see how the prediction holds up in the lab.
+Lately I’ve been exploring molecular dynamics to see how a protein moves while a toxin is bound to it. I’d like to follow the protein a little longer. Once the two separate, does it go back to moving the way it did before?
+
+---
+
+If you work in bioinformatics, structural biology, or pharmacology, I’d be happy to compare notes. I’m especially interested in projects where we can test a model’s predictions in the lab.
 
 [LinkedIn](https://www.linkedin.com/in/aleff-ferreira-francisco/) · [Lattes CV](http://lattes.cnpq.br/6740177714494876)
