@@ -1,18 +1,16 @@
-# aleff-ferreira/README.md
+# Hi, I’m Aleff 👋
 
-👋 Hi, I’m @aleff-ferreira
+I’m a biomedical scientist with a PhD in Biomolecules from São Paulo State University (UNESP). I study how toxins interact with biomolecules, with the goal of informing treatments for neglected diseases.
 
-🔬 **About Me:**  
-Biomedical Scientist with a PhD in Biomolecules from UNESP, specializing in the interaction of toxins with biomolecules for therapeutic applications in neglected diseases.
+## Research interests
 
-🌱 **Currently Exploring:**  
-- Advanced molecular dynamics and computational modeling.
+I’m exploring molecular dynamics and computational modeling as tools for identifying bioactive compounds.
 
-💼 **Open to Collaborations:**  
-- **Interdisciplinary Research:** Partnering with experts in bioinformatics, structural biology, and pharmacology to advance drug discovery and development.
-- **Innovative Solutions:** Collaborating on projects that leverage in silico modeling to identify and validate new bioactive compounds with therapeutic potential.
-- **Academic and Industry Partnerships:** Working with institutions or companies focused on translational research, particularly those aiming to bridge the gap between computational predictions and experimental validation.
+## Collaborations
 
-📫 **Connect with Me:**  
+I’m open to academic and industry collaborations in bioinformatics, structural biology, and pharmacology. I’m especially interested in drug discovery projects that use computational predictions to guide experimental validation.
+
+## Connect
+
 - [LinkedIn](https://www.linkedin.com/in/aleff-ferreira-francisco/)
-- [Lattes](http://lattes.cnpq.br/6740177714494876)
+- [Lattes CV](http://lattes.cnpq.br/6740177714494876)
